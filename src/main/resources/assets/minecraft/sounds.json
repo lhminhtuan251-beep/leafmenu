@@ -1,0 +1,23 @@
+{
+  "ui.button.click": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "leafmenu:ui/click1",
+        "volume": 0.9
+      },
+      {
+        "name": "leafmenu:ui/click2",
+        "volume": 0.9
+      },
+      {
+        "name": "leafmenu:ui/click3",
+        "volume": 0.9
+      },
+      {
+        "name": "leafmenu:ui/click4",
+        "volume": 0.9
+      }
+    ]
+  }
+}

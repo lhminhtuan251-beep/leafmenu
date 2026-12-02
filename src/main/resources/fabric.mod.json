@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "leafmenu",
+  "version": "${version}",
+  "name": "Leaf Menu",
+  "description": "Video nen cho menu, nhac nen, nut bam tong mau la thu, am thanh click va hieu ung la roi tren nut.",
+  "authors": ["Leaf Menu"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.leafmenu.LeafMenuClient"]
+  },
+  "mixins": [
+    { "config": "leafmenu.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

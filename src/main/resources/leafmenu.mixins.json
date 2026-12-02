@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.leafmenu.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MusicTrackerMixin",
+    "RotatingCubeMapRendererMixin",
+    "ScreenMixin",
+    "PressableWidgetMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
